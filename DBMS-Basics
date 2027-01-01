@@ -1,0 +1,24 @@
+# DBMS Basics
+
+## 1. What is Data?
+Data means raw facts and figures.
+
+Example: Student name, roll number and marks.
+
+## 2. What is a Database?
+A database is an organised collection of data.
+
+## 3. What is DBMS?
+DBMS stands for Database Management System.
+It is software used to store, manage, retrieve and update data.
+
+## 4. Examples of DBMS
+- MySQL
+- Oracle
+- PostgreSQL
+
+## 5. Advantages of DBMS
+1. Reduces data duplication.
+2. Provides data security.
+3. Makes data management easier.
+4. Allows easy data retrieval.
